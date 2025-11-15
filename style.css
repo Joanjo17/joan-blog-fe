@@ -1,0 +1,38 @@
+:root{
+   --backgroundcolor:#ffffe1;
+}
+
+body{
+   background-color: var(--backgroundcolor);
+   margin: 0;
+   font-family:Arial, Helvetica;
+}  
+header{
+   display: flex;
+   flex-direction: row;
+   align-items: center;
+   justify-content: space-between;
+   font-size: 1.5rem;
+   background-color: blanchedalmond;
+   padding: 15px;
+}
+
+header a{
+   text-decoration: none;
+}
+
+.title-header{
+   color: black;
+   font-size: 2rem;
+}
+
+.main-nav ul{
+   display: flex;
+   flex-direction: row;
+   gap: 15px;
+   list-style: none;
+   padding: 0;
+}
+li a{
+   color: black;
+}
